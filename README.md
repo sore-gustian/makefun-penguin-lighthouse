@@ -14,3 +14,5 @@ have to worry.
 Run `python3 main.py` to copy the image to `/output/entry.png`
 (or pass an output directory as the first argument, or set
 `OUTPUT_DIR`).
+
+![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-image-the-penguin-on-the-1cee052e.svg)
